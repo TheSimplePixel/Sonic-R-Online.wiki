@@ -30,6 +30,7 @@ You require an ISO file to play the game due to verification and installation. [
 Once you have your ISO of the 1998 copy, place the iso into the folder named "iso" in your game directory and name it "sonicr.iso"
 
 ## You're all set to play!
-Make sure to use launch.bat to launch the game and **IMPORTANTLY SPAM CLICK YOUR DESKTOP AS THE GAME LAUNCHES** this allows the game to register your game input (some developers ask you to install another program for this but spamming works just as well in my experience).
+Make sure to use launch.bat to launch the game and you're good!
+If you have problems with input or you cannot hit your up arrow, delete dinput.dll and spam click your desktop as the game launches this allows the game to register your game input. (dinput usually fixes this).
 
 (If this doesn't work for you, you can use something like dxwnd to hook the input but that's up to you)
