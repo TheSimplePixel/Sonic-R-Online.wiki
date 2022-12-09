@@ -2,7 +2,7 @@
 1. Once you get your hands on an ISO or CD file mount the disk and extract all files onto any part onto any disk you own that's not the CD-DISK. (Example: C:)
 2. Click Properties on SETUP.EXE and go to Properties and select compatibility mode for Windows 98.
 ![image](https://user-images.githubusercontent.com/42420434/206615632-c40a4180-7ce2-439d-b5e0-c885e926f3a8.png)
-3. Run Setup.exe type in where you want to install your game manually (copy and paste doesn't work)
+3. Run Setup.exe and type in where you want to install your game manually (copy and paste doesn't work)
 
 ## Install the Patch
 You can either use the zip file or MSI installer to install the patch to the same folder you installed the original game content.
