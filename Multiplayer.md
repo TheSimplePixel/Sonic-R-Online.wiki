@@ -29,10 +29,11 @@ To fix this you can do two options manual or automatic.
 Simply launch ZeroTierPatch.bat and **run as administrator**
 
 ![image](https://user-images.githubusercontent.com/42420434/206628456-96224697-888a-4d55-9d60-4faa3776d15a.png)
+
 ![image](https://user-images.githubusercontent.com/42420434/206628379-3360f635-db0a-4ede-b41d-3a0e4f755354.png)
 
 ## Manual ZeroTier Firewall
- search '_Firewall_' and click on Windows Defender Firewall
+Search '_Firewall_' and click on Windows Defender Firewall
 
 ![image](https://user-images.githubusercontent.com/42420434/206618847-b06f9116-066e-4ddf-90fb-a8258464be6f.png)
 
