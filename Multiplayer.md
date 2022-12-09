@@ -19,6 +19,10 @@ Enter your 16 digit network code and have your friends do the same.
 
 ![image](https://user-images.githubusercontent.com/42420434/206618247-59b70ae3-85b5-410b-9427-e56c98bba43a.png)
 
+You need to allow each user to actually join for their IP to be generated, check the checkmark when their client connects and make sure to give them a nickname to know who is who!
+
+![image](https://user-images.githubusercontent.com/42420434/206630691-19bdc3b0-b690-4dfb-ab67-225066911f0f.png)
+
 #  **Important: We need to allow ZeroTier through the windows firewall**
 
 A problem with ZeroTier that many have is that _it simply doesn't work after a correct install._
