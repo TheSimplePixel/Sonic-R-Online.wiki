@@ -1,4 +1,3 @@
-# Welcome to the Sonic-R-Online repo!
 Sonic R Online brings back the netplay from the 1998 version of Sonic R.
 
 This project was inspired by the nostalgia of playing Sonic R as a child,
