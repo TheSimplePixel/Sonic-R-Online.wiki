@@ -7,7 +7,7 @@ Install ZeroTier [here](https://www.zerotier.com/download/)
 
 Create a network by logging in [here](https://my.zerotier.com/)
 
-Have you and your friends join that network in ZeroTier by accessing it from the Tray
+Have you and your friends join that network in ZeroTier by accessing it from the Tray.
 
 ![image](https://user-images.githubusercontent.com/42420434/206618013-dd6656df-acdb-4de5-ab77-c8f9918d0adf.png)
 
