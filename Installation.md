@@ -10,14 +10,17 @@ You can find them in the releases tab.
 
 ## Install Inmm
 1. Install Inmm [here](https://cryo.jp/_inmm/) and click on the latest version to install.
+
 ![image](https://user-images.githubusercontent.com/42420434/206616141-eef31c66-cea7-40a3-a43a-f5108d2fa750.png)
 2. Run the installer (you can uncheck shortcuts as you will not need to directly run this application)
 
 ## Configure dgVoodo
 1. Run DgVodooCpl.exe (In the game directory you chose and extracted the patch to) 
 2. Select Full Screen and set the scaling mode to Stretched 4:3 aspect ratio.
+
 ![image](https://user-images.githubusercontent.com/42420434/206616415-4950ac1a-3493-444e-8279-8c9fcd6ec4fe.png)
 3. Click the DirectX tab and uncheck dgVoodoo Watermark.
+
 ![image](https://user-images.githubusercontent.com/42420434/206616347-1d79a5d9-6028-4c9c-b9ad-80d8a26aeef2.png)
 
 ## ISO
