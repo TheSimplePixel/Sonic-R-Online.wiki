@@ -12,6 +12,7 @@ You can find them in the releases tab.
 1. Install Inmm [here](https://cryo.jp/_inmm/) and click on the latest version to install.
 
 ![image](https://user-images.githubusercontent.com/42420434/206616141-eef31c66-cea7-40a3-a43a-f5108d2fa750.png)
+
 2. Run the installer (you can uncheck shortcuts as you will not need to directly run this application)
 
 ## Configure dgVoodo
