@@ -3,6 +3,7 @@ The main thing many of you came here for is the multiplayer! So let's set that u
 ## Set up network with ZeroTier
 Using ZeroTier we can emulate a LAN network to play with friends.
 Install ZeroTier [here](https://www.zerotier.com/download/)
+
 Create a network by logging in [here](https://my.zerotier.com/)
 Have you and your friends join that network in ZeroTier by accessing it from the Tray
 
