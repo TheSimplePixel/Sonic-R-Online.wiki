@@ -21,6 +21,7 @@ You can find them in the releases tab.
 ![image](https://user-images.githubusercontent.com/42420434/206616415-4950ac1a-3493-444e-8279-8c9fcd6ec4fe.png)
 
 3. Click the DirectX tab and uncheck dgVoodoo Watermark.
+
 ![image](https://user-images.githubusercontent.com/42420434/206616347-1d79a5d9-6028-4c9c-b9ad-80d8a26aeef2.png)
 
 ## ISO
