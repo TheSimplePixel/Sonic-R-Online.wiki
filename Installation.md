@@ -8,14 +8,14 @@
 You can either use the zip file or MSI installer to install the patch to the same folder you installed the original game content.
 You can find them in the releases tab.
 
-## Install Inmm
+## Install Inmm (Handles audio)
 1. Install Inmm [here](https://cryo.jp/_inmm/) and click on the latest version to install.
 
 ![image](https://user-images.githubusercontent.com/42420434/206616141-eef31c66-cea7-40a3-a43a-f5108d2fa750.png)
 
 2. Run the installer (you can uncheck shortcuts as you will not need to directly run this application)
 
-## Configure dgVoodo
+## Configure dgVoodo (Handles graphics)
 1. Run DgVodooCpl.exe (In the game directory you chose and extracted the patch to) 
 2. Select Full Screen and set the scaling mode to Stretched 4:3 aspect ratio.
 
