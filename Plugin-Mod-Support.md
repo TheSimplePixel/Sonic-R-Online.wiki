@@ -5,3 +5,6 @@ Some examples:
 https://gamebanana.com/sounds/download/39581#FileInfo_364767
 https://gamebanana.com/sounds/download/39571#FileInfo_364699
 https://gamebanana.com/sounds/download/43560#FileInfo_408678
+
+Here as modified version of the popular mod "Sonic R Mania" the works with the music setup in Sonic R Online:
+https://github.com/TheSimplePixel/Sonic-R-Online/releases/tag/Mods
