@@ -1,7 +1,7 @@
 ## Joining a lobby
 Select Network Mode 
 
-![image](https://user-images.githubusercontent.com/42420434/206629942-860181e1-6b1d-401c-b65a-113574db0440.png)
+<img src="https://user-images.githubusercontent.com/42420434/206629942-860181e1-6b1d-401c-b65a-113574db0440.png" width="500">
 
 Give yourself a name you'd like others to see and use.
 
