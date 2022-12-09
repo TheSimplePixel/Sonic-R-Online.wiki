@@ -21,5 +21,6 @@ Put the savefile in "save"
 
 ### ZeroTier isn't closing?
 Zerotier will always be connected to the lan unless you specifically click and disconnect fron that network. (Make sure to remember to do this after you play!)
+
 ![image](https://user-images.githubusercontent.com/42420434/206659555-856a2338-3527-44f9-86d5-b7817c36bf03.png)
 
