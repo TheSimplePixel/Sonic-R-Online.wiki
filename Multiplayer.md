@@ -33,12 +33,25 @@ Simply launch ZeroTierPatch.bat and **run as administrator**
 ![image](https://user-images.githubusercontent.com/42420434/206628379-3360f635-db0a-4ede-b41d-3a0e4f755354.png)
 
 ## Manual ZeroTier Firewall
-Search '_Firewall_' and click on Windows Defender Firewall
+Search '_Firewall_' and click on Windows Defender Firewall.
 
 ![image](https://user-images.githubusercontent.com/42420434/206618847-b06f9116-066e-4ddf-90fb-a8258464be6f.png)
 
-Open Advanced Settings
+Open Advanced Settings.
+
 ![image](https://user-images.githubusercontent.com/42420434/206618900-9f521bf7-c514-4185-a5b3-cd05164f4c17.png)
 
+Navigate to Inbound Rules and Create a new rule.
+Select Custom.
+
+![image](https://user-images.githubusercontent.com/42420434/206628587-d7e47b8c-1a26-4652-8460-2f0d873cf48a.png)
+
+All programs.
+
+Continue.
+
+Enable Remote Address.
+
+![image](https://user-images.githubusercontent.com/42420434/206628630-26d59bbb-dbe9-401b-946b-ee31d19b67fe.png)
 
 
