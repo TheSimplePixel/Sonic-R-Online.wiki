@@ -10,4 +10,4 @@ Have you and your friends join that network in ZeroTier by accessing it from the
 
 Enter your 16 digit network code and have your friends do the same.
 
-![image](https://user-images.githubusercontent.com/42420434/206618021-f58f39b8-3025-4ef9-b7aa-7a0c6e28b073.png)
+![image](https://user-images.githubusercontent.com/42420434/206618247-59b70ae3-85b5-410b-9427-e56c98bba43a.png)
