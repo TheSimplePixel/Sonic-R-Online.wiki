@@ -10,3 +10,11 @@ Unfortunately the latency was designed for LAN so depending on the distance and 
 This is an AMD issue, if you have this issue go to dgVoodoo DirectX tab and enable Fast Video memory access.
 
 ![image](https://user-images.githubusercontent.com/42420434/206638343-c746adb7-f31f-4163-9a38-c401386ebfbd.png)
+
+### Savefile?
+Sega and fans would appreciate if you would take your time to complete the game but if you already have before then download the savefile here:
+
+https://github.com/TheSimplePixel/Sonic-R-Online/releases/tag/SaveFile
+
+Put the savefile in "save"
+
