@@ -32,4 +32,4 @@ Once you have your ISO of the 1998 copy, place the iso into the folder named "is
 ## You're all set to play!
 Make sure to use launch.bat to launch the game and **IMPORTANTLY SPAM CLICK YOUR DESKTOP AS THE GAME LAUNCHES** this allows the game to register your game input (some developers ask you to install another program for this but spamming works just as well in my experience).
 
-
+(If this doesn't work for you, you can use something like dxwnd to hook the input but that's up to you)
