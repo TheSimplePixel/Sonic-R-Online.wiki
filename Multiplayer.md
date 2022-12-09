@@ -19,7 +19,7 @@ Enter your 16 digit network code and have your friends do the same.
 
 ![image](https://user-images.githubusercontent.com/42420434/206618247-59b70ae3-85b5-410b-9427-e56c98bba43a.png)
 
-### **Important: We need to allow ZeroTier through the windows firewall**
+#  **Important: We need to allow ZeroTier through the windows firewall**
 
 A problem with ZeroTier that many have is that _it simply doesn't work after a correct install._
 
