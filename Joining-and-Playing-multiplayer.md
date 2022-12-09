@@ -26,8 +26,6 @@ Do the same steps as before but instead of hitting F2 to enter an IP address hit
 
 ![image](https://user-images.githubusercontent.com/42420434/206631280-c7a9aa7e-d5c2-40a1-b937-12ca2a6f4ef5.png)
 
-(Do not worry about the lack this occurs whenever the game uses wifi)
-
 Hit F1 to create a match when the game unfreezes. (It freezes every time it checks for new games)
 
 ![image](https://user-images.githubusercontent.com/42420434/206631348-00a04be3-e22f-4e42-b226-a86177ebb262.png)
