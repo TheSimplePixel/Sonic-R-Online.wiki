@@ -18,7 +18,8 @@ You can find them in the releases tab.
 1. Run DgVodooCpl.exe (In the game directory you chose and extracted the patch to) 
 2. Select Full Screen and set the scaling mode to Stretched 4:3 aspect ratio.
 
-![image](https://user-images.githubusercontent.com/42420434/206616415-4950ac1a-3493-444e-8279-8c9fcd6ec4fe.png "image")
+![image](https://user-images.githubusercontent.com/42420434/206616415-4950ac1a-3493-444e-8279-8c9fcd6ec4fe.png)
+
 3. Click the DirectX tab and uncheck dgVoodoo Watermark.
 ![image](https://user-images.githubusercontent.com/42420434/206616347-1d79a5d9-6028-4c9c-b9ad-80d8a26aeef2.png)
 
