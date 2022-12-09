@@ -1,10 +1,10 @@
-# Install Game Files
+## Install Game Files
 1. Once you get your hands on an ISO or CD file mount the disk and extract all files onto any part onto any disk you own that's not the CD-DISK. (Example: C:)
 2. Click Properties on SETUP.EXE and go to Properties and select compatibility mode for Windows 98.
 ![image](https://user-images.githubusercontent.com/42420434/206615632-c40a4180-7ce2-439d-b5e0-c885e926f3a8.png)
 3. Run Setup.exe type in where you want to install your game manually (copy and paste doesn't work)
 
-# Install the Patch
+## Install the Patch
 You can either use the zip file or MSI installer to install the patch to the same folder you installed the original game content.
 You can find them in the releases tab.
 
@@ -20,11 +20,11 @@ You can find them in the releases tab.
 3. Click the DirectX tab and uncheck dgVoodoo Watermark.
 ![image](https://user-images.githubusercontent.com/42420434/206616347-1d79a5d9-6028-4c9c-b9ad-80d8a26aeef2.png)
 
-# ISO
+## ISO
 You require an ISO file to play the game due to verification and installation. [You can turn a CD-ROM or Disk of Sonic R into an iso](https://wincdemu.sysprogs.org/tutorials/create/).
 Once you have your ISO of the 1998 copy, place the iso into the folder named "iso" in your game directory and name it "sonicr.iso"
 
-# You're all set to play!
+## You're all set to play!
 Make sure to use launch.bat to launch the game and **IMPORTANTLY SPAM CLICK YOUR DESKTOP AS THE GAME LAUNCHES** this allows the game to register your game input (some developers ask you to install another program for this but spamming works just as well in my experience).
 
 
