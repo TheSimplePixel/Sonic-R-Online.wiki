@@ -48,10 +48,20 @@ Select Custom.
 
 All programs.
 
-Continue.
+![image](https://user-images.githubusercontent.com/42420434/206628667-76389635-3065-4a54-8c23-ec9ed91d29ec.png)
 
-Enable Remote Address.
+Skip and continue.
+
+![image](https://user-images.githubusercontent.com/42420434/206628691-fdf87f41-7964-40ff-8632-44cdc625b944.png)
+
+Enable Remote Addresses.
 
 ![image](https://user-images.githubusercontent.com/42420434/206628630-26d59bbb-dbe9-401b-946b-ee31d19b67fe.png)
 
+Select the range 
+From: 192.168.192.1
+To: 192.168.192.254
 
+![image](https://user-images.githubusercontent.com/42420434/206628737-99b6b8dd-0b34-45d7-b38c-396b3525c90d.png)
+
+Continue and name your firewall rule anything (example: ZeroTier)
