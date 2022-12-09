@@ -22,7 +22,16 @@ Enter your 16 digit network code and have your friends do the same.
 ### **Important: We need to allow ZeroTier through the windows firewall**
 
 A problem with ZeroTier that many have is that _it simply doesn't work after a correct install._
-To fix this search '_Firewall_' and click on Windows Defender Firewall|
+
+To fix this you can do two options manual or automatic.
+
+## Automatic ZeroTier Firewall
+Simply launch ZeroTierPatch and **run as administrator**
+
+![image](https://user-images.githubusercontent.com/42420434/206628379-3360f635-db0a-4ede-b41d-3a0e4f755354.png)
+
+## Manual ZeroTier Firewall
+ search '_Firewall_' and click on Windows Defender Firewall
 
 ![image](https://user-images.githubusercontent.com/42420434/206618847-b06f9116-066e-4ddf-90fb-a8258464be6f.png)
 
