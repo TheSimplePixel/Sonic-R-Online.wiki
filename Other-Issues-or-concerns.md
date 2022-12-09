@@ -5,3 +5,8 @@ The background music for the game actual comes from _inmmserv while the sound ef
 
 ### Wifi is super laggy 
 Unfortunately the latency was designed for LAN so depending on the distance and connection speeds on everyone playing it might be very difficult to play a stable match.
+
+### White and black texures!?
+This is an AMD issue, if you have this issue go to dgVoodoo DirectX tab and enable Fast Video memory access.
+
+![image](https://user-images.githubusercontent.com/42420434/206638343-c746adb7-f31f-4163-9a38-c401386ebfbd.png)
