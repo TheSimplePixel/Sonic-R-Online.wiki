@@ -1,3 +1,6 @@
+### My input is broken? (can't use up arrow or other arrows)
+Delete dinput.dll and spam click as the game launches to register your input or use something like DXWND.
+
 ### The game is too loud or I can't turn down the volume!
 The background music for the game actual comes from _inmmserv while the sound effects come from the actual sr_net.exe, so turn those down depending on how loud it is. (It can be really loud at the start)
 
