@@ -26,8 +26,9 @@ A problem with ZeroTier that many have is that _it simply doesn't work after a c
 To fix this you can do two options manual or automatic.
 
 ## Automatic ZeroTier Firewall
-Simply launch ZeroTierPatch and **run as administrator**
+Simply launch ZeroTierPatch.bat and **run as administrator**
 
+![image](https://user-images.githubusercontent.com/42420434/206628456-96224697-888a-4d55-9d60-4faa3776d15a.png)
 ![image](https://user-images.githubusercontent.com/42420434/206628379-3360f635-db0a-4ede-b41d-3a0e4f755354.png)
 
 ## Manual ZeroTier Firewall
